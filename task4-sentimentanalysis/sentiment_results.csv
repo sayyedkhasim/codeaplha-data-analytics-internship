@@ -1,0 +1,26 @@
+Review,Sentiment,Positive_Score,Negative_Score,Neutral_Score,Compound_Score
+This book is amazing and very interesting,Positive,0.576,0.0,0.424,0.7778
+I really enjoyed reading this book,Positive,0.473,0.0,0.527,0.5563
+Excellent story and wonderful characters,Positive,0.712,0.0,0.288,0.8126
+I love this book,Positive,0.677,0.0,0.323,0.6369
+The book is fantastic,Positive,0.545,0.0,0.455,0.5574
+Very useful and informative book,Positive,0.444,0.0,0.556,0.4927
+This is the best book I have read,Positive,0.412,0.0,0.588,0.6369
+The story is beautiful and engaging,Positive,0.612,0.0,0.388,0.743
+I am happy with this book,Positive,0.481,0.0,0.519,0.5719
+Highly recommended book,Positive,0.511,0.0,0.489,0.2716
+This book is terrible,Negative,0.0,0.508,0.492,-0.4767
+I hate this book,Negative,0.0,0.649,0.351,-0.5719
+Very boring and disappointing story,Negative,0.0,0.669,0.331,-0.7233
+The book is very bad,Negative,0.0,0.487,0.513,-0.5849
+Waste of money and time,Negative,0.0,0.412,0.588,-0.4215
+Poor writing and terrible content,Negative,0.0,0.674,0.326,-0.7351
+I did not enjoy reading this book,Negative,0.0,0.345,0.655,-0.3875
+The story is confusing and dull,Negative,0.0,0.535,0.465,-0.5574
+Not worth buying,Negative,0.0,0.454,0.546,-0.1695
+I am disappointed with this book,Negative,0.0,0.437,0.563,-0.4767
+The book has 200 pages,Neutral,0.0,0.0,1.0,0.0
+This book contains five chapters,Neutral,0.0,0.0,1.0,0.0
+The story is about a young student,Neutral,0.0,0.0,1.0,0.0
+The book was published recently,Neutral,0.0,0.0,1.0,0.0
+I read this book yesterday,Neutral,0.0,0.0,1.0,0.0

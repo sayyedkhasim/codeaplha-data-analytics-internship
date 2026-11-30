@@ -1,0 +1,57 @@
+
+========================================
+       BOOKS DATASET - EDA REPORT
+========================================
+
+1. DATASET OVERVIEW
+
+Total Books: 1000
+Total Columns: 6
+
+2. DATA QUALITY
+
+Missing Values: 0
+Duplicate Records: 0
+
+3. PRICE ANALYSIS
+
+Average Price: 35.07
+Highest Price: 59.99
+Lowest Price: 10.00
+
+4. RATING ANALYSIS
+
+Average Rating: 2.92
+Most Common Rating: 1
+
+5. CATEGORY ANALYSIS
+
+Total Categories: 50
+Category with Most Books:
+Default
+
+6. HYPOTHESIS TESTING
+
+Correlation: 0.0282
+P-value: 0.3736
+
+Conclusion:
+There is insufficient statistical evidence
+of a linear relationship between book price
+and rating.
+
+7. FINAL CONCLUSION
+
+The dataset contains 1000 book records.
+The dataset has no missing values or
+duplicate records.
+
+Price, rating and category analysis were
+performed using Python.
+
+Charts were created using Matplotlib
+and Seaborn.
+
+========================================
+             END OF REPORT
+========================================

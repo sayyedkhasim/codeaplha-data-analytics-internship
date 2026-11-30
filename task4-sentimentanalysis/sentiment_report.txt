@@ -1,0 +1,7 @@
+BOOK REVIEW SENTIMENT ANALYSIS REPORT
+-------------------------------------
+Positive: 10 reviews (40.00%)
+Negative: 10 reviews (40.00%)
+Neutral: 5 reviews (20.00%)
+
+Overall Sentiment: Positive
